@@ -1,0 +1,8 @@
+# Never commit secrets or real data
+.env
+.env.*
+*.key
+*.pem
+data/
+__pycache__/
+.DS_Store
