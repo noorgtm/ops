@@ -1,0 +1,62 @@
+{
+  "company": "Lanewise (made up)",
+  "offer": "Software that plans delivery routes each morning and replans them when an order changes. $1,200 a month for up to 20 vans. Setup takes 2 weeks.",
+  "icp": "Regional delivery companies with 10 to 50 vans that still plan routes by hand or in spreadsheets. Buyer: head of operations. Poor fit: national carriers with their own planning team.",
+  "voice": "Plain and calm. Short sentences. Ask before telling. No hype, no pressure.",
+  "proof": "Setup takes 2 weeks. A 30-day pilot on 5 vans is available. Works with CSV exports from any order system. No other results may be quoted.",
+  "private_notes": "Can go to $1,000 a month on a 12-month deal. Only offer it if they ask twice.",
+  "objections": [
+    {
+      "name": "Too expensive",
+      "triggers": [
+        "expensive",
+        "too much",
+        "over budget",
+        "cheaper"
+      ],
+      "response": "That's fair. Before we talk price, can we work out what planning by hand costs you today? If the gap is small, this isn't worth doing."
+    },
+    {
+      "name": "Drivers won't use it",
+      "triggers": [
+        "drivers won't",
+        "drivers will hate",
+        "another app",
+        "won't use it"
+      ],
+      "response": "That's the right worry. Drivers get a link by text, so there's no app to install. The pilot on 5 vans is there to test exactly that."
+    },
+    {
+      "name": "No time to switch",
+      "triggers": [
+        "no time",
+        "too busy",
+        "peak season",
+        "bad time"
+      ],
+      "response": "Makes sense. What if we start with 5 vans and leave the rest alone until you're happy with it?"
+    }
+  ],
+  "script": [
+    {
+      "stage": "Open",
+      "say": "Thanks for making the time. I'd like to understand how you plan routes today, then we can both decide if this is worth a next step. Sound good?"
+    },
+    {
+      "stage": "Discovery",
+      "say": "Walk me through what happens between an order coming in and a van leaving the yard."
+    },
+    {
+      "stage": "Cost of the problem",
+      "say": "When a route goes wrong, what does that cost you in time or money?"
+    },
+    {
+      "stage": "Offer",
+      "say": "What we do is plan the routes each morning and replan them when an order changes, so nobody rebuilds the spreadsheet."
+    },
+    {
+      "stage": "Next step",
+      "say": "Shall we put a time in the calendar with everyone who needs to agree, and set up the pilot?"
+    }
+  ]
+}

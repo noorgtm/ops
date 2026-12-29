@@ -1,0 +1,70 @@
+{
+  "id": "bant",
+  "name": "BANT",
+  "criteria": [
+    {
+      "id": "budget",
+      "name": "Budget",
+      "weight": 2,
+      "good": "There is money set aside, or a clear way to get it.",
+      "ask": "Is there a budget for this already, or would we need to make the case for one?",
+      "signals": [
+        "budget",
+        "set aside",
+        "afford",
+        "spend",
+        "funding"
+      ]
+    },
+    {
+      "id": "authority",
+      "name": "Authority",
+      "weight": 2,
+      "good": "We know who decides and who can block it.",
+      "ask": "Who signs off on spend like this, and how do they like to be brought in?",
+      "signals": [
+        "cfo",
+        "ceo",
+        "sign off",
+        "signs off",
+        "approves",
+        "budget owner",
+        "holds the budget"
+      ]
+    },
+    {
+      "id": "need",
+      "name": "Need",
+      "weight": 3,
+      "good": "They described a real problem, and it matters now.",
+      "ask": "What happens if this is still the same in six months?",
+      "signals": [
+        "problem",
+        "struggling",
+        "frustrating",
+        "manual",
+        "by hand",
+        "losing",
+        "miss",
+        "late",
+        "too long",
+        "pain"
+      ]
+    },
+    {
+      "id": "timing",
+      "name": "Timing",
+      "weight": 2,
+      "good": "There is a date they need this by, and a reason for it.",
+      "ask": "When do you need this working, and what is driving that date?",
+      "signals": [
+        "this quarter",
+        "next quarter",
+        "by the end of",
+        "deadline",
+        "before",
+        "as soon as"
+      ]
+    }
+  ]
+}

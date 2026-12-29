@@ -1,0 +1,97 @@
+{
+  "id": "spiced",
+  "name": "SPICED",
+  "criteria": [
+    {
+      "id": "situation",
+      "name": "Situation",
+      "weight": 1,
+      "good": "We understand their setup today: team, tools and volume.",
+      "ask": "Walk me through how this works today.",
+      "signals": [
+        "we use",
+        "our team",
+        "right now",
+        "currently",
+        "today we"
+      ]
+    },
+    {
+      "id": "pain",
+      "name": "Pain",
+      "weight": 3,
+      "good": "They described the problem in their own words and what happens if nothing changes.",
+      "ask": "What happens if this is still the same in six months?",
+      "signals": [
+        "problem",
+        "struggling",
+        "frustrating",
+        "manual",
+        "by hand",
+        "losing",
+        "miss",
+        "late",
+        "too long",
+        "pain"
+      ]
+    },
+    {
+      "id": "impact",
+      "name": "Impact",
+      "weight": 3,
+      "good": "They linked the problem to money, time or risk, with a number.",
+      "ask": "What would you need to see change, in numbers, for this to be worth doing?",
+      "signals": [
+        "per month",
+        "a month",
+        "per week",
+        "hours a",
+        "percent",
+        "revenue",
+        "costs us",
+        "target",
+        "kpi"
+      ]
+    },
+    {
+      "id": "critical-event",
+      "name": "Critical event",
+      "weight": 2,
+      "good": "There is a date after which waiting costs them something.",
+      "ask": "What happens if this isn't in place by then?",
+      "signals": [
+        "deadline",
+        "by the end of",
+        "peak",
+        "renewal",
+        "before",
+        "launch",
+        "contract ends"
+      ]
+    },
+    {
+      "id": "decision",
+      "name": "Decision",
+      "weight": 2,
+      "good": "We know who decides, how, and on what.",
+      "ask": "If this looks right, what happens between today and a signed agreement?",
+      "signals": [
+        "cfo",
+        "ceo",
+        "sign off",
+        "signs off",
+        "approves",
+        "budget owner",
+        "holds the budget",
+        "next step",
+        "procurement",
+        "legal",
+        "security review",
+        "pilot",
+        "by the end of",
+        "timeline",
+        "board"
+      ]
+    }
+  ]
+}

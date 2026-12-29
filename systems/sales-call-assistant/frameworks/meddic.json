@@ -1,0 +1,108 @@
+{
+  "id": "meddic",
+  "name": "MEDDIC",
+  "criteria": [
+    {
+      "id": "metrics",
+      "name": "Metrics",
+      "weight": 2,
+      "good": "They put a number on the problem or the result they want.",
+      "ask": "What would you need to see change, in numbers, for this to be worth doing?",
+      "signals": [
+        "per month",
+        "a month",
+        "per week",
+        "hours a",
+        "percent",
+        "revenue",
+        "costs us",
+        "target",
+        "kpi"
+      ]
+    },
+    {
+      "id": "economic-buyer",
+      "name": "Economic buyer",
+      "weight": 3,
+      "good": "We know who controls the budget, and have met them or agreed how to.",
+      "ask": "Who signs off on spend like this, and how do they like to be brought in?",
+      "signals": [
+        "cfo",
+        "ceo",
+        "sign off",
+        "signs off",
+        "approves",
+        "budget owner",
+        "holds the budget"
+      ]
+    },
+    {
+      "id": "decision-criteria",
+      "name": "Decision criteria",
+      "weight": 2,
+      "good": "They told us what they will judge options on, and in what order.",
+      "ask": "When you compare options, what has to be true for one to win?",
+      "signals": [
+        "must have",
+        "has to",
+        "needs to",
+        "integrate",
+        "compare",
+        "looking for",
+        "requirement"
+      ]
+    },
+    {
+      "id": "decision-process",
+      "name": "Decision process",
+      "weight": 2,
+      "good": "We know the steps, the people and the dates from here to a signature.",
+      "ask": "If this looks right, what happens between today and a signed agreement?",
+      "signals": [
+        "next step",
+        "procurement",
+        "legal",
+        "security review",
+        "pilot",
+        "by the end of",
+        "timeline",
+        "board"
+      ]
+    },
+    {
+      "id": "pain",
+      "name": "Identify pain",
+      "weight": 3,
+      "good": "They described the problem in their own words and what happens if nothing changes.",
+      "ask": "What happens if this is still the same in six months?",
+      "signals": [
+        "problem",
+        "struggling",
+        "frustrating",
+        "manual",
+        "by hand",
+        "losing",
+        "miss",
+        "late",
+        "too long",
+        "pain"
+      ]
+    },
+    {
+      "id": "champion",
+      "name": "Champion",
+      "weight": 3,
+      "good": "Someone with influence wants this and has agreed to push for it internally.",
+      "ask": "Who else feels this as much as you do, and would back it in the room?",
+      "signals": [
+        "i want this",
+        "i'll bring",
+        "i'll push",
+        "i can get",
+        "i'll set up",
+        "my recommendation",
+        "i'm behind"
+      ]
+    }
+  ]
+}

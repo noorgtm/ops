@@ -8,10 +8,10 @@ Each system comes with the thinking behind it: the problem, the approach, the re
 
 | System | What it does |
 | --- | --- |
-| *The first systems are on the way.* | |
+| [Sales call assistant](systems/sales-call-assistant/) | Researches the prospect, ticks off your MEDDIC checklist during the call, and scores it afterwards |
 
 ## Strategy notes
 
 | Note | What it covers |
 | --- | --- |
-| *Coming soon.* | |
+| [Scoring sales calls without fooling yourself](notes/scoring-sales-calls.md) | When a call score helps, which framework to pick, and where it misleads |

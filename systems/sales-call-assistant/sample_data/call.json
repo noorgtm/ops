@@ -1,0 +1,81 @@
+{
+  "details": {
+    "company": "Fernhill Couriers (made up)",
+    "website": "https://fernhill.example.com",
+    "contact": "Sam Example",
+    "title": "Head of Operations",
+    "goal": "Agree a 30-day pilot on 5 vans",
+    "framework": "meddic"
+  },
+  "transcript": "Me: Thanks for making the time. I'd like to understand how you plan routes today, then we can both decide if this is worth a next step. Sound good?\nThem: Sounds good. Honestly the timing is right.\nMe: Walk me through what happens between an order coming in and a van leaving the yard.\nThem: One person builds the routes by hand in a spreadsheet every morning. It takes about 3 hours a day, and it's a problem whenever they're off sick.\nMe: When a route goes wrong, what does that cost you in time or money?\nThem: Late drops, mostly. Missed slots cost us around 4,000 a month in refunds.\nMe: That adds up. What have you tried so far?\nThem: We got a quote from another vendor last year. It has to work with our order system, and they couldn't do that.\nMe: Understood. We work from a CSV export, so it doesn't matter which system you use.\nThem: OK. My worry is the drivers won't use it. They've got enough on their phones.",
+  "research": {
+    "status": "done",
+    "processor": "sample",
+    "result": {
+      "summary": "Fernhill Couriers is a made-up same-day delivery company with 24 vans and two depots. It serves local shops and pharmacies.",
+      "icp_fit": "Good fit. 24 vans is inside the 10 to 50 range and routes appear to be planned by hand.",
+      "recent_events": [
+        "Opened a second depot in the autumn",
+        "Advertised for a route planner last month"
+      ],
+      "contact": "Sam Example has run operations for three years. No public posts were found about route planning.",
+      "likely_pains": [
+        "Planning depends on one person. Evidence: the route planner job ad.",
+        "Missed delivery slots. Evidence: customer reviews."
+      ],
+      "current_tools": [
+        "Spreadsheets, named in the job ad"
+      ],
+      "likely_objections": [
+        "Drivers won't use another app",
+        "No time to switch before the busy season"
+      ],
+      "opener": "You opened a second depot this autumn. How has that changed the way you plan the morning?",
+      "criteria": [
+        {
+          "id": "metrics",
+          "known": "A review mentions refunds for missed slots, so late drops probably have a cost.",
+          "ask": "What do refunds for missed slots add up to in a month?"
+        },
+        {
+          "id": "economic-buyer",
+          "known": "Unknown. The site lists an owner and a finance lead.",
+          "ask": "Who signs off on software spend, you or the owner?"
+        },
+        {
+          "id": "decision-criteria",
+          "known": "Their order system appears in a job ad, so fitting in with it probably matters.",
+          "ask": "What does this have to work with on day one?"
+        },
+        {
+          "id": "decision-process",
+          "known": "Unknown.",
+          "ask": "If the pilot goes well, what happens next on your side?"
+        },
+        {
+          "id": "pain",
+          "known": "A job ad for a route planner says routes are built in spreadsheets.",
+          "ask": "What happens on the days your planner is away?"
+        },
+        {
+          "id": "champion",
+          "known": "The contact owns operations, so they likely feel this most.",
+          "ask": "Who else would be glad to see this fixed?"
+        }
+      ]
+    },
+    "basis": [
+      {
+        "field": "summary",
+        "reasoning": "Made-up sample. No real company was researched.",
+        "confidence": "high",
+        "citations": [
+          {
+            "title": "Sample source",
+            "url": "https://fernhill.example.com/about"
+          }
+        ]
+      }
+    ]
+  }
+}
