@@ -1,0 +1,350 @@
+{
+ "+12125550100": {
+  "Is Valid": true,
+  "Activity Score": 72,
+  "Line Type": "Landline",
+  "Carrier": "Sample Carrier"
+ },
+ "+13125550101": {
+  "Is Valid": true,
+  "Activity Score": 50,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+14155550102": {
+  "Is Valid": true,
+  "Activity Score": 82,
+  "Line Type": "Landline",
+  "Carrier": "Sample Carrier"
+ },
+ "+15125550103": {
+  "Is Valid": true,
+  "Activity Score": 20,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+16175550104": {
+  "Is Valid": true,
+  "Activity Score": 85,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+16465550105": {
+  "Is Valid": true,
+  "Activity Score": 10,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+17205550106": {
+  "Is Valid": true,
+  "Activity Score": 30,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+12065550107": {
+  "Is Valid": true,
+  "Activity Score": 20,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+13035550108": {
+  "Is Valid": true,
+  "Activity Score": 89,
+  "Line Type": "Landline",
+  "Carrier": "Sample Carrier"
+ },
+ "+14045550109": {
+  "Is Valid": true,
+  "Activity Score": 20,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+12125550110": {
+  "Is Valid": true,
+  "Activity Score": 78,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+13125550111": {
+  "Is Valid": true,
+  "Activity Score": 88,
+  "Line Type": "FixedVOIP",
+  "Carrier": "Sample Carrier"
+ },
+ "+14155550112": {
+  "Is Valid": true,
+  "Activity Score": 10,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+15125550113": {
+  "Is Valid": true,
+  "Activity Score": 82,
+  "Line Type": "FixedVOIP",
+  "Carrier": "Sample Carrier"
+ },
+ "+16175550114": {
+  "Is Valid": true,
+  "Activity Score": 40,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+16465550115": {
+  "Is Valid": true,
+  "Activity Score": 81,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+17205550116": {
+  "Is Valid": true,
+  "Activity Score": 20,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+12065550117": {
+  "Is Valid": true,
+  "Activity Score": 50,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+13035550118": {
+  "Is Valid": true,
+  "Activity Score": 73,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+12125550120": {
+  "Is Valid": true,
+  "Activity Score": 84,
+  "Line Type": "Landline",
+  "Carrier": "Sample Carrier"
+ },
+ "+13125550121": {
+  "Is Valid": true,
+  "Activity Score": 92,
+  "Line Type": "Landline",
+  "Carrier": "Sample Carrier"
+ },
+ "+14155550122": {
+  "Is Valid": true,
+  "Activity Score": 40,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+15125550123": {
+  "Is Valid": true,
+  "Activity Score": 86,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+16175550124": {
+  "Is Valid": true,
+  "Activity Score": 72,
+  "Line Type": "FixedVOIP",
+  "Carrier": "Sample Carrier"
+ },
+ "+16465550125": {
+  "Is Valid": true,
+  "Activity Score": 50,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+17205550126": {
+  "Is Valid": true,
+  "Activity Score": 20,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+12065550127": {
+  "Is Valid": true,
+  "Activity Score": 95,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+14045550129": {
+  "Is Valid": true,
+  "Activity Score": 20,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+12125550130": {
+  "Is Valid": true,
+  "Activity Score": 94,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+13125550131": {
+  "Is Valid": true,
+  "Activity Score": 81,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+14155550132": {
+  "Is Valid": true,
+  "Activity Score": 87,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+15125550133": {
+  "Is Valid": true,
+  "Activity Score": 85,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+16175550134": {
+  "Is Valid": true,
+  "Activity Score": 82,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+16465550135": {
+  "Is Valid": true,
+  "Activity Score": 10,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+17205550136": {
+  "Is Valid": true,
+  "Activity Score": 83,
+  "Line Type": "FixedVOIP",
+  "Carrier": "Sample Carrier"
+ },
+ "+12065550137": {
+  "Is Valid": true,
+  "Activity Score": 82,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+13035550138": {
+  "Is Valid": true,
+  "Activity Score": 40,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+14045550139": {
+  "Is Valid": true,
+  "Activity Score": 72,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+12125550140": {
+  "Is Valid": true,
+  "Activity Score": 86,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+13125550141": {
+  "Is Valid": true,
+  "Activity Score": 78,
+  "Line Type": "FixedVOIP",
+  "Carrier": "Sample Carrier"
+ },
+ "+14155550142": {
+  "Is Valid": false,
+  "Activity Score": null,
+  "Line Type": null,
+  "Carrier": null
+ },
+ "+15125550143": {
+  "Is Valid": true,
+  "Activity Score": 74,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+16175550144": {
+  "Is Valid": true,
+  "Activity Score": 80,
+  "Line Type": "NonFixedVOIP",
+  "Carrier": "Sample Carrier"
+ },
+ "+16465550145": {
+  "Is Valid": true,
+  "Activity Score": 10,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+17205550146": {
+  "Is Valid": true,
+  "Activity Score": 20,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+12065550147": {
+  "Is Valid": true,
+  "Activity Score": 40,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+13035550148": {
+  "Is Valid": true,
+  "Activity Score": 30,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+14045550149": {
+  "Is Valid": true,
+  "Activity Score": 93,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+12125550150": {
+  "Is Valid": true,
+  "Activity Score": 100,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+13125550151": {
+  "Is Valid": true,
+  "Activity Score": 50,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+14155550152": {
+  "Is Valid": true,
+  "Activity Score": 40,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+15125550153": {
+  "Is Valid": true,
+  "Activity Score": 80,
+  "Line Type": "NonFixedVOIP",
+  "Carrier": "Sample Carrier"
+ },
+ "+16175550154": {
+  "Is Valid": true,
+  "Activity Score": 50,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+16465550155": {
+  "Is Valid": true,
+  "Activity Score": 30,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+17205550156": {
+  "Is Valid": false,
+  "Activity Score": null,
+  "Line Type": null,
+  "Carrier": null
+ },
+ "+12065550157": {
+  "Is Valid": true,
+  "Activity Score": 40,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ },
+ "+13035550158": {
+  "Is Valid": false,
+  "Activity Score": null,
+  "Line Type": null,
+  "Carrier": null
+ },
+ "+14045550159": {
+  "Is Valid": true,
+  "Activity Score": 50,
+  "Line Type": "Mobile",
+  "Carrier": "Sample Carrier"
+ }
+}

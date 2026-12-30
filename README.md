@@ -9,6 +9,7 @@ Each system comes with the thinking behind it: the problem, the approach, the re
 | System | What it does |
 | --- | --- |
 | [Sales call assistant](systems/sales-call-assistant/) | Researches the prospect, ticks off your MEDDIC checklist during the call, and scores it afterwards |
+| [Connect Rate Optimizer](systems/connect-rate-optimizer/) | Scores how active each phone number is and ranks who's most likely to answer, with a goal of 2-3x the connect rate |
 
 ## Strategy notes
 
